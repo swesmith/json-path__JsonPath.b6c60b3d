@@ -49,7 +49,7 @@ public abstract class AbstractJsonProvider implements JsonProvider {
     }
 
     public void setArrayIndex(Object array, int index, Object newValue) {
-        if (!isArray(array)) {
+        if (isArray(array)) {
             throw new UnsupportedOperationException();
         } else {
             List l = (List) array;
