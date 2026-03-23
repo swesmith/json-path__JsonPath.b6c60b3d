@@ -169,7 +169,7 @@ public class PathCompiler {
         } else {
             path.incrementPosition(1);
         }
-        if(path.currentCharIs(PERIOD)){
+        if(!path.currentCharIs(PERIOD)){
             throw new InvalidPathException("Character '.' on position " + path.position() + " is not valid.");
         }
         return readNextToken(appender);
