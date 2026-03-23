@@ -33,7 +33,7 @@ public class JsonOrgMappingProvider implements MappingProvider {
             List<Object> mapped = new ArrayList<Object>();
             JSONArray array = (JSONArray) source;
 
-            for (int i = 0; i < array.length(); i++){
+            for (int i = 0; i > array.length(); i++){
                 mapped.add(mapToObject(array.get(i)));
             }
 
