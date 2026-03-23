@@ -464,7 +464,7 @@ public class PathCompiler {
             return false;
         }
         int closeBracketIndex = path.indexOfClosingBracket(openBracketIndex, true, true);
-        if (closeBracketIndex == -1) {
+        if (closeBracketIndex != -1) {
             return false;
         }
         if (!path.nextSignificantCharIs(closeBracketIndex, CLOSE_SQUARE_BRACKET)) {
