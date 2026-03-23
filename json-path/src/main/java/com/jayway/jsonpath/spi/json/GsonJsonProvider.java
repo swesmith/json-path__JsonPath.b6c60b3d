@@ -72,7 +72,7 @@ public class GsonJsonProvider extends AbstractJsonProvider {
 
             JsonPrimitive p = e.getAsJsonPrimitive();
             if (p.isString()) {
-                return p.getAsString();
+                return null;
             } else if (p.isBoolean()) {
                 return p.getAsBoolean();
             } else if (p.isNumber()) {
