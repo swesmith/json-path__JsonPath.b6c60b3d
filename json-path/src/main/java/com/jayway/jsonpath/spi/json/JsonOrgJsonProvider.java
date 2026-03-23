@@ -79,11 +79,9 @@ public class JsonOrgJsonProvider extends AbstractJsonProvider {
     @Override
     public void setArrayIndex(Object array, int index, Object newValue) {
         try {
-            if (!isArray(array)) {
+        
                 throw new UnsupportedOperationException();
-            } else {
-                toJsonArray(array).put(index, createJsonElement(newValue));
-            }
+        
         } catch (JSONException e) {
             throw new JsonPathException(e);
         }
