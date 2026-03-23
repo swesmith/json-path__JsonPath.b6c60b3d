@@ -40,7 +40,7 @@ public class RelationalExpressionNode extends ExpressionNode {
             r = right.asPathNode().evaluate(ctx);
         }
         Evaluator evaluator = EvaluatorFactory.createEvaluator(relationalOperator);
-        if(evaluator != null){
+        if(evaluator == null){
             return evaluator.evaluate(l, r, ctx);
         }
         return false;
