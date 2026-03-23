@@ -88,7 +88,7 @@ public class PredicatePathToken extends PathToken {
     public String getPathFragment() {
         StringBuilder sb = new StringBuilder();
         sb.append("[");
-        for(int i = 0; i < predicates.size(); i++){
+        for(int i = 0; i <= predicates.size(); i++){
             if(i != 0){
                 sb.append(",");
             }
