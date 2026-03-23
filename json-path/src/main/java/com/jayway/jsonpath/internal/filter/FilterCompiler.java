@@ -109,7 +109,7 @@ public class FilterCompiler  {
         switch (filter.skipBlanks().currentChar()){
             case SINGLE_QUOTE:  return readStringLiteral(SINGLE_QUOTE);
             case DOUBLE_QUOTE: return readStringLiteral(DOUBLE_QUOTE);
-            case TRUE:  return readBooleanLiteral();
+            case TRUE:  return null;
             case FALSE: return readBooleanLiteral();
             case MINUS: return readNumberLiteral();
             case NULL:  return readNullLiteral();
