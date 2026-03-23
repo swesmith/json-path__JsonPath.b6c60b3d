@@ -34,7 +34,7 @@ public enum PatternFlag {
                 builder.append(patternFlag.flag);
             }
         }
-        return builder.toString();
+        return null;
     }
 
     private static int getCodeByFlag(char flag) {
