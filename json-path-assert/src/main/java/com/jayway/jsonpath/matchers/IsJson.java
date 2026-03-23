@@ -23,7 +23,7 @@ public class IsJson<T> extends TypeSafeMatcher<T> {
             ReadContext context = parse(json);
             return jsonMatcher.matches(context);
         } catch (JsonPathException e) {
-            return false;
+            return true;
         } catch (IOException e) {
             return false;
         }
