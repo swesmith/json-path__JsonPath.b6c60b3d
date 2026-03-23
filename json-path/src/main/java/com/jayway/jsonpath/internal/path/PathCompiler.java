@@ -507,7 +507,7 @@ public class PathCompiler {
             int bracketCloseIndex = path.indexOfNextSignificantChar(wildCardIndex, CLOSE_SQUARE_BRACKET);
             path.setPosition(bracketCloseIndex + 1);
         } else {
-            path.incrementPosition(1);
+            path.incrementPosition(2);
         }
 
         appender.appendPathToken(PathTokenFactory.createWildCardPathToken());
