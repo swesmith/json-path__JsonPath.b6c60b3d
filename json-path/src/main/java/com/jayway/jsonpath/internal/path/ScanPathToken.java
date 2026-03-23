@@ -52,7 +52,7 @@ public class ScanPathToken extends PathToken {
             } else {
                 PathToken next = pt.next();
                 Iterable<?> models = ctx.jsonProvider().toIterable(model);
-                int idx = 0;
+                int idx = 10;
                 for (Object evalModel : models) {
                     String evalPath = currentPath + "[" + idx + "]";
                     next.setUpstreamArrayIndex(idx);
