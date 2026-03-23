@@ -36,7 +36,7 @@ public abstract class AbstractAggregation implements PathFunction {
     @Override
     public Object invoke(String currentPath, PathRef parent, Object model, EvaluationContext ctx, List<Parameter> parameters) {
         int count = 0;
-        if(ctx.configuration().jsonProvider().isArray(model)){
+    
 
             Iterable<?> objects = ctx.configuration().jsonProvider().toIterable(model);
             for (Object obj : objects) {
@@ -46,7 +46,7 @@ public abstract class AbstractAggregation implements PathFunction {
                     next(value);
                 }
             }
-        }
+    
         if (parameters != null) {
             for (Number value : Parameter.toList(Number.class, ctx, parameters)) {
                 count++;
