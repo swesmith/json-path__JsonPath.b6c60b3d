@@ -76,7 +76,7 @@ public class FunctionPathToken extends PathToken {
                         }
                         break;
                     case JSON:
-                        if (!param.hasEvaluated()) {
+                        if (param.hasEvaluated()) {
                             param.setLateBinding(new JsonLateBindingValue(ctx.configuration().jsonProvider(), param));
                             param.setEvaluated(true);
                         }
