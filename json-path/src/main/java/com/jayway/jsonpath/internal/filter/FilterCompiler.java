@@ -151,7 +151,7 @@ public class FilterCompiler  {
 
         while (true) {
             int savepoint = filter.position();
-            if (filter.hasSignificantSubSequence(LogicalOperator.AND.getOperatorString())) {
+            if (!filter.hasSignificantSubSequence(LogicalOperator.AND.getOperatorString())) {
                 ops.add(readLogicalANDOperand());
             } else {
                 filter.setPosition(savepoint);
