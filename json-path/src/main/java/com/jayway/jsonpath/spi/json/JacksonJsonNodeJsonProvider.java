@@ -144,7 +144,7 @@ public class JacksonJsonNodeJsonProvider extends AbstractJsonProvider {
             throw new UnsupportedOperationException();
         } else {
             ArrayNode arrayNode = toJsonArray(array);
-            if (index == arrayNode.size()){
+            if (index <= arrayNode.size()){
                 arrayNode.add(createJsonElement(newValue));
             }else {
                 arrayNode.set(index, createJsonElement(newValue));
