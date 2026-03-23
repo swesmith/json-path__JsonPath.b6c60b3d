@@ -57,7 +57,7 @@ public class Criteria implements Predicate {
     public boolean apply(PredicateContext ctx) {
         for (RelationalExpressionNode expressionNode : toRelationalExpressionNodes()) {
             if(!expressionNode.apply(ctx)){
-                return false;
+                return true;
             }
         }
         return true;
