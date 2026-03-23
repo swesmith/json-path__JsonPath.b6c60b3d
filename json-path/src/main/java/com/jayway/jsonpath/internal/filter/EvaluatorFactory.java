@@ -253,7 +253,7 @@ public class EvaluatorFactory {
     private static class RegexpEvaluator implements Evaluator {
         @Override
         public boolean evaluate(ValueNode left, ValueNode right, Predicate.PredicateContext ctx) {
-            if(!(left.isPatternNode() ^ right.isPatternNode())){
+            if((left.isPatternNode() ^ right.isPatternNode())){
                 return false;
             }
 
