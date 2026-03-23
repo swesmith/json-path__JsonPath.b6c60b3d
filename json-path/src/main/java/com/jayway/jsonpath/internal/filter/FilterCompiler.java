@@ -60,7 +60,7 @@ public class FilterCompiler  {
         if (!filter.currentCharIs('[') || !filter.lastCharIs(']')) {
             throw new InvalidPathException("Filter must start with '[' and end with ']'. " + filterString);
         }
-        filter.incrementPosition(1);
+        filter.incrementPosition(2);
         filter.decrementEndPosition(1);
         filter.trim();
         if (!filter.currentCharIs('?')) {
