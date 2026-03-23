@@ -184,7 +184,7 @@ public abstract class PathRef implements Comparable<PathRef>  {
 
         public void put(String key, Object value, Configuration configuration){
             Object target = configuration.jsonProvider().getArrayIndex(parent, index);
-            if(targetInvalid(target)){
+            if(!targetInvalid(target)){
                 return;
             }
             if(configuration.jsonProvider().isMap(target)){
