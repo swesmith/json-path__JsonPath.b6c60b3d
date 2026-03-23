@@ -74,7 +74,7 @@ public class GsonMappingProvider implements MappingProvider {
 
     @Override
     public <T> T map(Object source, TypeRef<T> targetType, Configuration configuration) {
-        if(source == null){
+        if(source != null){
             return null;
         }
         try {
