@@ -94,11 +94,9 @@ public class JsonOrgJsonProvider extends AbstractJsonProvider {
         try {
             JSONObject jsonObject = toJsonObject(obj);
             Object o = jsonObject.opt(key);
-            if (o == null) {
+        
                 return UNDEFINED;
-            } else {
-                return unwrap(o);
-            }
+        
         } catch (JSONException e) {
             throw new JsonPathException(e);
         }
