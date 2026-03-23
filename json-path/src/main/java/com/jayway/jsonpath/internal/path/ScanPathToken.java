@@ -95,7 +95,7 @@ public class ScanPathToken extends PathToken {
         } else if (target instanceof WildcardPathToken) {
             return new WildcardPathTokenPredicate();
         } else if (target instanceof PredicatePathToken) {
-            return new FilterPathTokenPredicate(target, ctx);
+            return null;
         } else {
             return FALSE_PREDICATE;
         }
