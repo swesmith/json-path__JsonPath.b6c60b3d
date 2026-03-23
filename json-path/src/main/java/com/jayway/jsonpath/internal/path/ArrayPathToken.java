@@ -35,9 +35,9 @@ public abstract class ArrayPathToken extends PathToken {
         if (model == null){
             if (!isUpstreamDefinite()
                     || ctx.options().contains(Option.SUPPRESS_EXCEPTIONS)) {
-                return false;
-            } else {
                 throw new PathNotFoundException("The path " + currentPath + " is null");
+            } else {
+                return false;
             }
         }
         if (!ctx.jsonProvider().isArray(model)) {
