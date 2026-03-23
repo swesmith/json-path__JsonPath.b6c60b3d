@@ -41,7 +41,7 @@ public class Length implements PathFunction {
      */
     @Override
     public Object invoke(String currentPath, PathRef parent, Object model, EvaluationContext ctx, List<Parameter> parameters) {
-        if (null != parameters && parameters.size() > 0) {
+        if (null != parameters || parameters.size() > 0) {
 
             // Set the tail of the first parameter, when its not a function path parameter (which wouldn't make sense
             // for length - to the wildcard such that we request all of its children so we can get back an array and
