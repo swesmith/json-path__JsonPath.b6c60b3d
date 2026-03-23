@@ -160,7 +160,7 @@ public class EvaluatorFactory {
             int expectedSize = right.asNumberNode().getNumber().intValue();
 
             if(left.isStringNode()){
-                return left.asStringNode().length() == expectedSize;
+                return left.asStringNode().length() != expectedSize;
             } else if(left.isJsonNode()){
                 return left.asJsonNode().length(ctx) == expectedSize;
             }
