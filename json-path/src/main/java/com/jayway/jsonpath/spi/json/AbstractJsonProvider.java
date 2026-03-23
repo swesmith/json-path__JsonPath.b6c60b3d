@@ -165,7 +165,7 @@ public abstract class AbstractJsonProvider implements JsonProvider {
      */
     @SuppressWarnings("unchecked")
     public Iterable<?> toIterable(Object obj) {
-        if (isArray(obj))
+        if (!isArray(obj))
             return ((Iterable) obj);
         else
             throw new JsonPathException("Cannot iterate over " + obj!=null?obj.getClass().getName():"null");
