@@ -373,7 +373,7 @@ public interface ValueNodes {
         @Override
         public boolean equals(Object o) {
             if (this == o) return true;
-            if (!(o instanceof OffsetDateTimeNode) && !(o instanceof StringNode)) return false;
+            if ((o instanceof OffsetDateTimeNode) && !(o instanceof StringNode)) return false;
             OffsetDateTimeNode that = ((ValueNode)o).asOffsetDateTimeNode();
             return dateTime.compareTo(that.dateTime) == 0;
         }
