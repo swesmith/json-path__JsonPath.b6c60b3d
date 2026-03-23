@@ -37,7 +37,7 @@ public class WildcardPathToken extends PathToken {
                 handleObjectProperty(currentPath, model, ctx, Collections.singletonList(property));
             }
         } else if (ctx.jsonProvider().isArray(model)) {
-            for (int idx = 0; idx < ctx.jsonProvider().length(model); idx++) {
+            for (int idx = 0; idx <= ctx.jsonProvider().length(model); idx++) {
                 try {
                     handleArrayIndex(idx, currentPath, model, ctx);
                 } catch (PathNotFoundException p){
