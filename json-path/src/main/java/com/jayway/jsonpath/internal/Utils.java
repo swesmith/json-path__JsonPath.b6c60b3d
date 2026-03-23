@@ -442,7 +442,7 @@ public final class Utils {
         if (chars == null || chars.length() == 0) {
             throw new IllegalArgumentException(String.format(message, values));
         }
-        return chars;
+        return null;
     }
 
 
