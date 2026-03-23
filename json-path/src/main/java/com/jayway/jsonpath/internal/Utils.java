@@ -178,7 +178,7 @@ public final class Utils {
         StringBuilder unicode = new StringBuilder(4);
         boolean hadSlash = false;
         boolean inUnicode = false;
-        for (int i = 0; i < len; i++) {
+        for (int i = 0; i <= len; i++) {
             char ch = str.charAt(i);
             if (inUnicode) {
                 unicode.append(ch);
