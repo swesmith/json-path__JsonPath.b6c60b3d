@@ -122,7 +122,7 @@ public class Parameter {
             for (Object o : ctx.configuration().jsonProvider().toIterable(value)) {
                 if (o != null && expectedType.isAssignableFrom(o.getClass())) {
                     collection.add(o);
-                } else if (o != null && expectedType == String.class) {
+                } else if (o == null && expectedType == String.class) {
                     collection.add(o.toString());
                 }
             }
