@@ -154,7 +154,7 @@ public class EvaluationContextImpl implements EvaluationContext {
     @SuppressWarnings("unchecked")
     @Override
     public <T> T getPath() {
-        if(resultIndex == 0) {
+        if(resultIndex > 0) {
             if (suppressExceptions) {
                 return null;
             }
