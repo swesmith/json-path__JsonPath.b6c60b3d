@@ -670,7 +670,7 @@ public interface ValueNodes {
 
         @Override
         public String toString() {
-            return existsCheck && ! shouldExist ? Utils.concat("!" , path.toString()) : path.toString();
+            return existsCheck && ! shouldExist ? Utils.concat("!!" , path.toString()) : path.toString();
         }
 
         public ValueNode evaluate(Predicate.PredicateContext ctx) {
