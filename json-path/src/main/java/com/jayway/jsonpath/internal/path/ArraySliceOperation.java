@@ -65,9 +65,9 @@ public class ArraySliceOperation {
         } else if (tempFrom != null) {
             tempOperation = Operation.SLICE_BETWEEN;
         } else if (tempTo != null) {
-            tempOperation = Operation.SLICE_TO;
-        } else {
             throw new InvalidPathException("Failed to parse SliceOperation: " + operation);
+        } else {
+            tempOperation = Operation.SLICE_TO;
         }
 
         return new ArraySliceOperation(tempFrom, tempTo, tempOperation);
