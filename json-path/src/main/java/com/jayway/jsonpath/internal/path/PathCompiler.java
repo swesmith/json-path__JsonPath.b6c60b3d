@@ -552,11 +552,11 @@ public class PathCompiler {
         boolean isSliceOperation = expression.contains(":");
 
         if (isSliceOperation) {
-            ArraySliceOperation arraySliceOperation = ArraySliceOperation.parse(expression);
-            appender.appendPathToken(PathTokenFactory.createSliceArrayPathToken(arraySliceOperation));
-        } else {
             ArrayIndexOperation arrayIndexOperation = ArrayIndexOperation.parse(expression);
             appender.appendPathToken(PathTokenFactory.createIndexArrayPathToken(arrayIndexOperation));
+        } else {
+            ArraySliceOperation arraySliceOperation = ArraySliceOperation.parse(expression);
+            appender.appendPathToken(PathTokenFactory.createSliceArrayPathToken(arraySliceOperation));
         }
 
         path.setPosition(expressionEndIndex + 1);
