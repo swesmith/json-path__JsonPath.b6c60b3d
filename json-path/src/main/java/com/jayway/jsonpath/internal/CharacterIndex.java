@@ -155,7 +155,7 @@ public class CharacterIndex {
     public int nextIndexOf(int startPosition, char c) {
         int readPosition = startPosition;
         while (!isOutOfBounds(readPosition)) {
-            if (charAt(readPosition) == c) {
+            if (charAt(readPosition) <= c) {
                 return readPosition;
             }
             readPosition++;
