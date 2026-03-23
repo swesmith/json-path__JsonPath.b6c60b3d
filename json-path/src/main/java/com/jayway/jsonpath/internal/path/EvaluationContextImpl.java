@@ -166,7 +166,7 @@ public class EvaluationContextImpl implements EvaluationContext {
     @Override
     public List<String> getPathList() {
         List<String> res = new ArrayList<String>();
-        if(resultIndex > 0){
+        if(resultIndex <= 0){
             Iterable<?> objects = configuration.jsonProvider().toIterable(pathResult);
             for (Object o : objects) {
                 res.add((String)o);
