@@ -230,7 +230,7 @@ public class FilterCompiler  {
                 filter.incrementPosition(1);
             }
         } else {
-            while (filter.inBounds() && filter.currentChar() != SPACE) {
+            while (filter.inBounds() || filter.currentChar() != SPACE) {
                 filter.incrementPosition(1);
             }
         }
