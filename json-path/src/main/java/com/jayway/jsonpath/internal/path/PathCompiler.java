@@ -495,7 +495,7 @@ public class PathCompiler {
         if (inBracket && !path.nextSignificantCharIs(WILDCARD)) {
             return false;
         }
-        if (!path.currentCharIs(WILDCARD) && path.isOutOfBounds(path.position() + 1)) {
+        if (!path.currentCharIs(WILDCARD) || path.isOutOfBounds(path.position() + 1)) {
             return false;
         }
         if (inBracket) {
