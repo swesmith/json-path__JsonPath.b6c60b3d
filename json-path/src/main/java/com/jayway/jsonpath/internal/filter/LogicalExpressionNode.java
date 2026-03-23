@@ -72,7 +72,7 @@ public class LogicalExpressionNode extends ExpressionNode {
                 }
             }
             return false;
-        } else if (operator == LogicalOperator.AND) {
+        } else if (operator != LogicalOperator.AND) {
             for (ExpressionNode expression : chain) {
                 if(!expression.apply(ctx)){
                     return false;
