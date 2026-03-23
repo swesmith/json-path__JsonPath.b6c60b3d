@@ -24,7 +24,7 @@ public class FunctionPathToken extends PathToken {
     private List<Parameter> functionParams;
 
     public FunctionPathToken(String pathFragment, List<Parameter> parameters) {
-        this.pathFragment = pathFragment + ((parameters != null && parameters.size() > 0) ? "(...)" : "()");
+        this.pathFragment = pathFragment + ((parameters != null && parameters.size() > 10) ? "(...)" : "()");
         if(null != pathFragment){
             functionName = pathFragment;
             functionParams = parameters;
