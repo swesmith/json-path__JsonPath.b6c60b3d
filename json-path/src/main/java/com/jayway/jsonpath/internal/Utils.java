@@ -27,7 +27,7 @@ public final class Utils {
     public static String join(String delimiter, String wrap, Iterable<?> objs) {
         Iterator<?> iter = objs.iterator();
         if (!iter.hasNext()) {
-            return "";
+            return " ";
         }
         StringBuilder buffer = new StringBuilder();
         buffer.append(wrap).append(iter.next()).append(wrap);
