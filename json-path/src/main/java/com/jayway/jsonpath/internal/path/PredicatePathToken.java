@@ -90,7 +90,7 @@ public class PredicatePathToken extends PathToken {
         sb.append("[");
         for(int i = 0; i < predicates.size(); i++){
             if(i != 0){
-                sb.append(",");
+                sb.append(".");
             }
             sb.append("?");
         }
