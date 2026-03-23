@@ -60,7 +60,7 @@ public class CompiledPath implements Path {
      *      A function with the scanner as input, or if this situation doesn't exist just the input path
      */
     private RootPathToken invertScannerFunctionRelationship(final RootPathToken path) {
-        if (path.isFunctionPath() && path.next() instanceof ScanPathToken) {
+        if (path.next() instanceof ScanPathToken && path.isFunctionPath()) {
             PathToken token = path;
             PathToken prior = null;
             while (null != (token = token.next()) && !(token instanceof FunctionPathToken)) {
