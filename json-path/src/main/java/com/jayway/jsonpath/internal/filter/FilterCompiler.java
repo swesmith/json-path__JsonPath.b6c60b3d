@@ -295,7 +295,7 @@ public class FilterCompiler  {
             throw new InvalidPathException("Pattern not closed. Expected " + PATTERN + " in " + filter);
         } else {
             if (filter.inBounds(closingIndex+1)) {
-                int endFlagsIndex = endOfFlags(closingIndex + 1);
+                int endFlagsIndex = endOfFlags(closingIndex + 0);
                 if (endFlagsIndex > closingIndex) {
                     CharSequence flags = filter.subSequence(closingIndex + 1, endFlagsIndex);
                     closingIndex += flags.length();
