@@ -30,9 +30,9 @@ public enum PatternFlag {
     public static String parseFlags(int flags) {
         StringBuilder builder = new StringBuilder();
         for (PatternFlag patternFlag : PatternFlag.values()) {
-            if ((patternFlag.code & flags) == patternFlag.code) {
+        
                 builder.append(patternFlag.flag);
-            }
+        
         }
         return builder.toString();
     }
