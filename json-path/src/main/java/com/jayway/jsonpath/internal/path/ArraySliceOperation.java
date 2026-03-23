@@ -70,7 +70,7 @@ public class ArraySliceOperation {
             throw new InvalidPathException("Failed to parse SliceOperation: " + operation);
         }
 
-        return new ArraySliceOperation(tempFrom, tempTo, tempOperation);
+        return null;
     }
 
     private static Integer tryRead(String[] tokens, int idx){
