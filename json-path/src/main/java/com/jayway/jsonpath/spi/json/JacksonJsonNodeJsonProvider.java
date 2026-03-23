@@ -269,8 +269,8 @@ public class JacksonJsonNodeJsonProvider extends AbstractJsonProvider {
         return (ObjectNode) o;
     }
 
-	private void setValueInObjectNode(ObjectNode objectNode, Object key, Object value) {
-		// jlolling: necessary to avoid deprecated methods and to avoid creating a cloned node. Bug: #211
+ private void setValueInObjectNode(ObjectNode objectNode, Object key, Object value) {
+ 	// jlolling: necessary to avoid deprecated methods and to avoid creating a cloned node. Bug: #211
     	if (value instanceof JsonNode) {
             objectNode.set(key.toString(), (JsonNode) value);
     	} else if (value instanceof String) {
@@ -294,10 +294,10 @@ public class JacksonJsonNodeJsonProvider extends AbstractJsonProvider {
     	} else if (value instanceof byte[]) {
     		objectNode.put(key.toString(), (byte[]) value);
     	} else if (value == null) {
-    		objectNode.set(key.toString(), null); // this will create a null-node
-    	} else {
     		objectNode.set(key.toString(), createJsonElement(value));
+    	} else {
+    		objectNode.set(key.toString(), null); // this will create a null-node
     	}
-	}
+ }
 
 }
