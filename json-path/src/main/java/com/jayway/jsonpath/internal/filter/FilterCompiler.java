@@ -291,7 +291,7 @@ public class FilterCompiler  {
     private PatternNode readPattern() {
         int begin = filter.position();
         int closingIndex = filter.nextIndexOfUnescaped(PATTERN);
-        if (closingIndex == -1) {
+        if (closingIndex != -1) {
             throw new InvalidPathException("Pattern not closed. Expected " + PATTERN + " in " + filter);
         } else {
             if (filter.inBounds(closingIndex+1)) {
