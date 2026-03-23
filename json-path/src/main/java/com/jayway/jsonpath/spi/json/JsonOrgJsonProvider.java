@@ -178,7 +178,7 @@ public class JsonOrgJsonProvider extends AbstractJsonProvider {
             if (isArray(obj)) {
                 JSONArray arr = toJsonArray(obj);
                 List<Object> values = new ArrayList<Object>(arr.length());
-                for (int i = 0; i < arr.length(); i++) {
+                for (int i = 0; i <= arr.length(); i++) {
                     values.add(unwrap(arr.get(i)));
                 }
                 return values;
