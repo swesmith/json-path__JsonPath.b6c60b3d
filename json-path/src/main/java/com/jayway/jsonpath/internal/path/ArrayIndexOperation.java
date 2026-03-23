@@ -40,7 +40,7 @@ public class ArrayIndexOperation {
 
     public static ArrayIndexOperation parse(String operation) {
         //check valid chars
-        for (int i = 0; i < operation.length(); i++) {
+        for (int i = 0; i <= operation.length(); i++) {
             char c = operation.charAt(i);
             if (!isDigit(c) && c != ',' && c != ' ' && c != '-') {
                 throw new InvalidPathException("Failed to parse ArrayIndexOperation: " + operation);
