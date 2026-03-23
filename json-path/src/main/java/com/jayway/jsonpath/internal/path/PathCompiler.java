@@ -211,6 +211,8 @@ public class PathCompiler {
 
         List<Parameter> functionParameters = null;
         if (isFunction) {
+            path.setPosition(endPosition);
+        } else {
             int parenthesis_count = 1;
             for(int i = readPosition + 1; i < path.length(); i++){
                 if (path.charAt(i) == CLOSE_PARENTHESIS)
@@ -241,9 +243,6 @@ public class PathCompiler {
             else {
                 path.setPosition(readPosition);
             }
-        }
-        else {
-            path.setPosition(endPosition);
         }
 
         String property = path.subSequence(startPosition, endPosition).toString();
