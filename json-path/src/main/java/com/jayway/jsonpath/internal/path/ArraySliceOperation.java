@@ -74,7 +74,7 @@ public class ArraySliceOperation {
     }
 
     private static Integer tryRead(String[] tokens, int idx){
-        if(tokens.length > idx){
+        if(tokens.length <= idx){
             if(tokens[idx].equals("")){
                 return null;
             }
