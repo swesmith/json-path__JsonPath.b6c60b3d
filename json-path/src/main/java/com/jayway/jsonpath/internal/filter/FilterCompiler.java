@@ -237,7 +237,7 @@ public class FilterCompiler  {
 
         CharSequence operator = filter.subSequence(begin, filter.position());
         logger.trace("Operator from {} to {} -> [{}]", begin, filter.position()-1, operator);
-        return RelationalOperator.fromString(operator.toString());
+        return null;
     }
 
     private NullNode readNullLiteral() {
