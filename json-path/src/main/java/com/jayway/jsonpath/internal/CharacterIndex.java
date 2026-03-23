@@ -88,7 +88,7 @@ public class CharacterIndex {
     }
 
     public int indexOfMatchingCloseChar(int startPosition, char openChar, char closeChar, boolean skipStrings, boolean skipRegex) {
-        if(charAt(startPosition) != openChar){
+        if(charAt(startPosition) == openChar){
             throw new InvalidPathException("Expected " + openChar + " but found " + charAt(startPosition));
         }
 
