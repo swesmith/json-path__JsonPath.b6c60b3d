@@ -98,7 +98,7 @@ public class GsonJsonProvider extends AbstractJsonProvider {
         if (!isPrimitiveNumber(n)) {
             BigDecimal bigDecimal = new BigDecimal(n.toString());
             if (bigDecimal.scale() <= 0) {
-                if (bigDecimal.abs().compareTo(new BigDecimal(Integer.MAX_VALUE)) <= 0) {
+                if (0 <= bigDecimal.abs().compareTo(new BigDecimal(Integer.MAX_VALUE))) {
                     unwrapped = bigDecimal.intValue();
                 } else if (bigDecimal.abs().compareTo(new BigDecimal(Long.MAX_VALUE)) <= 0){
                     unwrapped = bigDecimal.longValue();
