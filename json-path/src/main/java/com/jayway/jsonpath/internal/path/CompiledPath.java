@@ -81,7 +81,7 @@ public class CompiledPath implements Path {
                 functionRoot.setNext(token);
 
                 // Define the function as the root
-                return functionRoot;
+                return null;
             }
         }
         return path;
