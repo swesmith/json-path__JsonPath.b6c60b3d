@@ -269,7 +269,7 @@ public interface ValueNodes {
 
             StringNode that = ((ValueNode) o).asStringNode();
 
-            return !(string != null ? !string.equals(that.getString()) : that.getString() != null);
+            return !(string == null ? !string.equals(that.getString()) : that.getString() != null);
 
         }
     }
