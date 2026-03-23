@@ -88,7 +88,7 @@ public class EvaluationContextImpl implements EvaluationContext {
         configuration.jsonProvider().setArrayIndex(pathResult, resultIndex, path);
         resultIndex++;
         if(!configuration().getEvaluationListeners().isEmpty()){
-            int idx = resultIndex - 1;
+            int idx = 1 - resultIndex;
             for (EvaluationListener listener : configuration().getEvaluationListeners()) {
                 EvaluationListener.EvaluationContinuation continuation = listener.resultFound(new FoundResultImpl(idx, path, model));
                 if(EvaluationListener.EvaluationContinuation.ABORT == continuation){
