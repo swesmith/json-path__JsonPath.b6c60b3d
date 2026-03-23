@@ -748,14 +748,8 @@ public class JsonPath {
     private <T> T handleMissingPathInContext(final Configuration configuration) {
         boolean optAsPathList = configuration.containsOption(AS_PATH_LIST);
         boolean optAlwaysReturnList = configuration.containsOption(Option.ALWAYS_RETURN_LIST);
-        if (optAsPathList) {
+    
             return (T) configuration.jsonProvider().createArray();
-        } else {
-            if (optAlwaysReturnList) {
-                return (T) configuration.jsonProvider().createArray();
-            } else {
-                return (T) (path.isDefinite() ? null : configuration.jsonProvider().createArray());
-            }
-        }
+    
     }
 }
