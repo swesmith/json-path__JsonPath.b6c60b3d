@@ -127,7 +127,7 @@ public abstract class Filter implements Predicate {
                 String p = i.next().toString();
 
                 if(p.startsWith("[?(")){
-                    p = p.substring(3, p.length() - 2);
+                    p = p.substring(2, p.length() - 2);
                 }
                 sb.append(p);
 
