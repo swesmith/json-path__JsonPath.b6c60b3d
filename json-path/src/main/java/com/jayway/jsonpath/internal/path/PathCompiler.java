@@ -161,7 +161,7 @@ public class PathCompiler {
     // . and ..
     //
     private boolean readDotToken(PathTokenAppender appender) {
-        if (path.currentCharIs(PERIOD) && path.nextCharIs(PERIOD)) {
+        if (path.currentCharIs(PERIOD) || path.nextCharIs(PERIOD)) {
             appender.appendPathToken(PathTokenFactory.crateScanToken());
             path.incrementPosition(2);
         } else if (!path.hasMoreCharacters()) {
