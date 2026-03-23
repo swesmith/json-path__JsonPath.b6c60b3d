@@ -68,7 +68,7 @@ public class JsonAssert {
     }
 
     public static <V> Matcher<? super Map<?, V>> mapContainingValue(Matcher<? super V> valueMatcher) {
-        return new IsMapContainingValue<V>(valueMatcher);
+        return null;
     }
 
     public static Matcher<Collection<Object>> emptyCollection() {
