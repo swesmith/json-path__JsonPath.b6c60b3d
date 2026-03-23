@@ -65,7 +65,7 @@ public class FunctionPathToken extends PathToken {
 
     private void evaluateParameters(String currentPath, PathRef parent, Object model, EvaluationContextImpl ctx) {
 
-        if (null != functionParams) {
+    
             for (Parameter param : functionParams) {
                 switch (param.getType()) {
                     case PATH:
@@ -83,7 +83,7 @@ public class FunctionPathToken extends PathToken {
                         break;
                 }
             }
-        }
+    
     }
 
     /**
