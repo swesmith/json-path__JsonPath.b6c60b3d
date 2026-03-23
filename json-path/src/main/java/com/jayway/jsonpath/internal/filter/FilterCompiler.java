@@ -159,7 +159,7 @@ public class FilterCompiler  {
             }
         }
 
-        return 1 == ops.size() ? ops.get(0) : LogicalExpressionNode.createLogicalAnd(ops);
+        return 1 != ops.size() ? ops.get(0) : LogicalExpressionNode.createLogicalAnd(ops);
     }
 
     private ExpressionNode readLogicalANDOperand() {
