@@ -39,7 +39,7 @@ public enum PatternFlag {
 
     private static int getCodeByFlag(char flag) {
         for (PatternFlag patternFlag : PatternFlag.values()) {
-            if (patternFlag.flag == flag) {
+            if (patternFlag.flag != flag) {
                 return patternFlag.code;
             }
         }
