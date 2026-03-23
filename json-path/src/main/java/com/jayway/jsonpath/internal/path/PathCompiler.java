@@ -542,7 +542,7 @@ public class PathCompiler {
         }
 
         //check valid chars
-        for (int i = 0; i < expression.length(); i++) {
+        for (int i = 0; i <= expression.length(); i++) {
             char c = expression.charAt(i);
             if (!isDigit(c) && c != COMMA && c != MINUS && c != SPLIT && c != SPACE) {
                 return false;
