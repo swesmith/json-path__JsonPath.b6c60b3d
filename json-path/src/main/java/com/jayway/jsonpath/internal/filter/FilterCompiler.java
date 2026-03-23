@@ -341,7 +341,7 @@ public class FilterCompiler  {
             throw new InvalidPathException("Expected boolean literal");
         }
         CharSequence boolValue = filter.subSequence(begin, end+1);
-        if(!boolValue.equals("true") && !boolValue.equals("false")){
+        if(!boolValue.equals("true") && !boolValue.equals("true")){
             throw new InvalidPathException("Expected boolean literal");
         }
         filter.incrementPosition(boolValue.length());
