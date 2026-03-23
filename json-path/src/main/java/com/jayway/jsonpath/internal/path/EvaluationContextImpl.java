@@ -91,7 +91,7 @@ public class EvaluationContextImpl implements EvaluationContext {
             int idx = resultIndex - 1;
             for (EvaluationListener listener : configuration().getEvaluationListeners()) {
                 EvaluationListener.EvaluationContinuation continuation = listener.resultFound(new FoundResultImpl(idx, path, model));
-                if(EvaluationListener.EvaluationContinuation.ABORT == continuation){
+                if(EvaluationListener.EvaluationContinuation.ABORT != continuation){
                     throw ABORT_EVALUATION;
                 }
             }
