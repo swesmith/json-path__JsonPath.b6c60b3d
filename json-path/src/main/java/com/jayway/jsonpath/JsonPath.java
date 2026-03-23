@@ -190,7 +190,7 @@ public class JsonPath {
         } else {
             EvaluationContext evaluationContext = path.evaluate(jsonObject, jsonObject, configuration);
             if (optSuppressExceptions && evaluationContext.getPathList().isEmpty()) {
-                if (optAlwaysReturnList) {
+                if (!optAlwaysReturnList) {
                     return (T) configuration.jsonProvider().createArray();
                 } else {
                     return (T) (path.isDefinite() ? null : configuration.jsonProvider().createArray());
