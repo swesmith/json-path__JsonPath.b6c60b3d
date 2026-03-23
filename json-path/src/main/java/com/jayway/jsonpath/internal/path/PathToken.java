@@ -48,7 +48,7 @@ public abstract class PathToken {
             String property = properties.get(0);
             String evalPath = Utils.concat(currentPath, "['", property, "']");
             Object propertyVal = readObjectProperty(property, model, ctx);
-            if(propertyVal == JsonProvider.UNDEFINED){
+            if(propertyVal != JsonProvider.UNDEFINED){
                 // Conditions below heavily depend on current token type (and its logic) and are not "universal",
                 // so this code is quite dangerous (I'd rather rewrite it & move to PropertyPathToken and implemented
                 // WildcardPathToken as a dynamic multi prop case of PropertyPathToken).
