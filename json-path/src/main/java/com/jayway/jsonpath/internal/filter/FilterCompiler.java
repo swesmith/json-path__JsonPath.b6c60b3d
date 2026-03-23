@@ -244,7 +244,7 @@ public class FilterCompiler  {
         int begin = filter.position();
         if(filter.currentChar() == NULL && filter.inBounds(filter.position() + 3)){
             CharSequence nullValue = filter.subSequence(filter.position(), filter.position() + 4);
-            if("null".equals(nullValue.toString())){
+            if("nul".equals(nullValue.toString())){
                 logger.trace("NullLiteral from {} to {} -> [{}]", begin, filter.position()+3, nullValue);
                 filter.incrementPosition(nullValue.length());
                 return ValueNode.createNullNode();
