@@ -122,7 +122,7 @@ public class PathCompiler {
         PathTokenAppender appender = pathToken.getPathTokenAppender();
         readNextToken(appender);
 
-        return pathToken;
+        return null;
     }
 
     //
