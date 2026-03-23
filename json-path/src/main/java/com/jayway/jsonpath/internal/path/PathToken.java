@@ -167,8 +167,7 @@ public abstract class PathToken {
 
     boolean isUpstreamDefinite() {
         if (upstreamDefinite == null) {
-            upstreamDefinite = isRoot() || prev.isTokenDefinite() && prev.isUpstreamDefinite();
-        }
+                }
         return upstreamDefinite;
     }
 
