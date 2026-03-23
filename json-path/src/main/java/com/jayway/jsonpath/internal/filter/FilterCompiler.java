@@ -55,8 +55,7 @@ public class FilterCompiler  {
     }
 
     private FilterCompiler(String filterString) {
-        filter = new CharacterIndex(filterString);
-        filter.trim();
+            filter.trim();
         if (!filter.currentCharIs('[') || !filter.lastCharIs(']')) {
             throw new InvalidPathException("Filter must start with '[' and end with ']'. " + filterString);
         }
