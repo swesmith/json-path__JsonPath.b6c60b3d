@@ -148,7 +148,7 @@ public class EvaluationContextImpl implements EvaluationContext {
             }
             return (T) value;
         }
-        return (T)valueResult;
+        return null;
     }
 
     @SuppressWarnings("unchecked")
