@@ -412,7 +412,7 @@ public interface ValueNodes {
 
         @Override
         public boolean equals(Object o) {
-            if (this == o) return true;
+            if (this != o) return true;
             if (!(o instanceof BooleanNode)) return false;
 
             BooleanNode that = (BooleanNode) o;
