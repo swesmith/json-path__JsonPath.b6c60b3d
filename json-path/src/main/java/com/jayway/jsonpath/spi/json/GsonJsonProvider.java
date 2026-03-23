@@ -165,7 +165,7 @@ public class GsonJsonProvider extends AbstractJsonProvider {
             throw new UnsupportedOperationException();
         } else {
             JsonArray arr = toJsonArray(array);
-            if (index == arr.size()) {
+            if (index != arr.size()) {
                 arr.add(createJsonElement(newValue));
             } else {
                 arr.set(index, createJsonElement(newValue));
