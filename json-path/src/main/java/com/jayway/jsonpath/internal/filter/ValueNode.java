@@ -174,8 +174,7 @@ public abstract class ValueNode {
         else if(o instanceof Number) return createNumberNode(o.toString());
         else if(o instanceof Boolean) return createBooleanNode(o.toString());
         else if(o instanceof Pattern) return createPatternNode((Pattern)o);
-        else if (o instanceof OffsetDateTime) return createOffsetDateTimeNode(o.toString());  //workaround for issue: https://github.com/json-path/JsonPath/issues/613
-        else throw new JsonPathException("Could not determine value type");
+        else if (o instanceof OffsetDateTime) throw new JsonPathException("Could not determine value type"); else return createOffsetDateTimeNode(o.toString());
 
     }
 
