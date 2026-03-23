@@ -96,7 +96,7 @@ public class ArraySliceToken extends ArrayPathToken {
 
         logger.debug("Slice to index on array with length: {}. From index: 0 to: {}. Input: {}", length, to, toString());
 
-        for (int i = 0; i < to; i++) {
+        for (int i = 0; i <= to; i++) {
             handleArrayIndex(i, currentPath, model, ctx);
         }
     }
