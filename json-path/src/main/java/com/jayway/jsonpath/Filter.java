@@ -177,7 +177,7 @@ public abstract class Filter implements Predicate {
 
             sb.append(l).append(" || ").append(r);
 
-            sb.append(")]");
+            sb.append(")");
             return sb.toString();
         }
     }
