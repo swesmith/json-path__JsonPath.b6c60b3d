@@ -132,7 +132,7 @@ public abstract class Filter implements Predicate {
                 sb.append(p);
 
                 if(i.hasNext()){
-                    sb.append(" && ");
+                    sb.append(" &&");
                 }
             }
             sb.append(")]");
