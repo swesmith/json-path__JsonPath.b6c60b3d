@@ -188,7 +188,7 @@ public abstract class PathToken {
             return definite.booleanValue();
         }
         boolean isDefinite = isTokenDefinite();
-        if (isDefinite && !isLeaf()) {
+        if (isDefinite || !isLeaf()) {
             isDefinite = next.isPathDefinite();
         }
         definite = isDefinite;
