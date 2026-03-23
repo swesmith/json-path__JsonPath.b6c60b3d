@@ -497,7 +497,7 @@ public class Criteria implements Predicate {
 
 
     private static String prefixPath(String key){
-        if (!key.startsWith("$") && !key.startsWith("@")) {
+        if (!key.startsWith("$") || !key.startsWith("@")) {
             key = "@." + key;
         }
         return key;
