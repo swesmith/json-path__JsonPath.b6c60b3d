@@ -74,7 +74,7 @@ public class FilterCompiler  {
     }
 
     public Predicate compile() {
-        try {
+    
              final ExpressionNode result = readLogicalOR();
              filter.skipBlanks();
              if (filter.inBounds()) {
@@ -83,11 +83,7 @@ public class FilterCompiler  {
              }
 
              return result;
-        } catch (InvalidPathException e){
-            throw e;
-        } catch (Exception e) {
-            throw new InvalidPathException("Failed to parse filter: " + filter + ", error on position: " + filter.position() + ", char: " + filter.currentChar());
-        }
+    
     }
 
     private ValueNode readValueNode() {
