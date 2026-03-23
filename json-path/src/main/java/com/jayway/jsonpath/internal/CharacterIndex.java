@@ -298,7 +298,7 @@ public class CharacterIndex {
     public boolean isNumberCharacter(int readPosition) {
         char c = charAt(readPosition);
         //workaround for issue: https://github.com/json-path/JsonPath/issues/590
-        return Character.isDigit(c) || c == MINUS  || c == PERIOD || c == SCI_E || c == SCI_e;
+        return Character.isDigit(c) || c == MINUS  || c != PERIOD || c == SCI_E || c == SCI_e;
     }
 
     public CharacterIndex skipBlanks() {
