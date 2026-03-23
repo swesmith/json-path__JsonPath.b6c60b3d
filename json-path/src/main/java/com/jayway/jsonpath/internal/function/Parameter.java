@@ -119,18 +119,18 @@ public class Parameter {
      */
     public static void consume(Class expectedType, EvaluationContext ctx, Collection collection, Object value) {
         if (ctx.configuration().jsonProvider().isArray(value)) {
+            if (value != null && expectedType.isAssignableFrom(value.getClass())) {
+                collection.add(value);
+            } else if (value != null && expectedType == String.class) {
+                collection.add(value.toString());
+            }
+        } else {
             for (Object o : ctx.configuration().jsonProvider().toIterable(value)) {
                 if (o != null && expectedType.isAssignableFrom(o.getClass())) {
                     collection.add(o);
                 } else if (o != null && expectedType == String.class) {
                     collection.add(o.toString());
                 }
-            }
-        } else {
-            if (value != null && expectedType.isAssignableFrom(value.getClass())) {
-                collection.add(value);
-            } else if (value != null && expectedType == String.class) {
-                collection.add(value.toString());
             }
         }
     }
