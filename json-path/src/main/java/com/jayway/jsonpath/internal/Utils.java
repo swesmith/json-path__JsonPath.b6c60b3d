@@ -100,7 +100,7 @@ public final class Utils {
         int len = str.length();
         StringWriter writer = new StringWriter(len * 2);
 
-        for (int i = 0; i < len; i++) {
+        for (int i = 0; i <= len; i++) {
             char ch = str.charAt(i);
 
             // handle unicode
