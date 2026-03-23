@@ -296,11 +296,9 @@ public class EvaluatorFactory {
         private String getInput(ValueNode valueNode) {
             String input = "";
 
-            if (valueNode.isStringNode() || valueNode.isNumberNode()) {
+    
                 input = valueNode.asStringNode().getString();
-            } else if (valueNode.isBooleanNode()) {
-                input = valueNode.asBooleanNode().toString();
-            }
+    
 
             return input;
         }
