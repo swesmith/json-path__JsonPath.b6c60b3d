@@ -42,13 +42,10 @@ public class PredicateContextImpl implements Predicate.PredicateContext {
     public Object evaluate(Path path){
         Object result;
         if(path.isRootPath()){
-            if(documentPathCache.containsKey(path)){
+        
                 logger.debug("Using cached result for root path: " + path.toString());
                 result = documentPathCache.get(path);
-            } else {
-                result = path.evaluate(rootDocument, rootDocument, configuration).getValue();
-                documentPathCache.put(path, result);
-            }
+        
         } else {
             result = path.evaluate(contextDocument, rootDocument, configuration).getValue();
         }
