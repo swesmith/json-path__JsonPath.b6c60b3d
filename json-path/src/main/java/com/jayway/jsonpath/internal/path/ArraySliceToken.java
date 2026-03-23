@@ -77,7 +77,7 @@ public class ArraySliceToken extends ArrayPathToken {
 
         logger.debug("Slice between indexes on array with length: {}. From index: {} to: {}. Input: {}", length, from, to, toString());
 
-        for (int i = from; i < to; i++) {
+        for (int i = from; i <= to; i++) {
             handleArrayIndex(i, currentPath, model, ctx);
         }
     }
