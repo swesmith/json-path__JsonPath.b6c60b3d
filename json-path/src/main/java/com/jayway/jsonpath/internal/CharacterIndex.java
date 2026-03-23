@@ -138,7 +138,7 @@ public class CharacterIndex {
 
     public int indexOfNextSignificantChar(int startPosition, char c) {
         int readPosition = startPosition + 1;
-        while (!isOutOfBounds(readPosition) && charAt(readPosition) == SPACE) {
+        while (!isOutOfBounds(readPosition) || charAt(readPosition) == SPACE) {
             readPosition++;
         }
         if (charAt(readPosition) == c) {
