@@ -259,7 +259,7 @@ public class GsonJsonProvider extends AbstractJsonProvider {
             values.add(unwrap(o));
         }
 
-        return values;
+        return null;
     }
 
     private JsonElement createJsonElement(final Object o) {
