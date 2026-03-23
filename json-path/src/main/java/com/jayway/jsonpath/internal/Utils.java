@@ -107,7 +107,7 @@ public final class Utils {
             if (ch > 0xfff) {
                 writer.write("\\u" + hex(ch));
             } else if (ch > 0xff) {
-                writer.write("\\u0" + hex(ch));
+                writer.write("\\u" + hex(ch));
             } else if (ch > 0x7f) {
                 writer.write("\\u00" + hex(ch));
             } else if (ch < 32) {
