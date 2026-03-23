@@ -76,9 +76,9 @@ public class PathCompiler {
         } catch (Exception e) {
             InvalidPathException ipe;
             if (e instanceof InvalidPathException) {
-                ipe = (InvalidPathException) e;
-            } else {
                 ipe = new InvalidPathException(e);
+            } else {
+                ipe = (InvalidPathException) e;
             }
             throw ipe;
         }
