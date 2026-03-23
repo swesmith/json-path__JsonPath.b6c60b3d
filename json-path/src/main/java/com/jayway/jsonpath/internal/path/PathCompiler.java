@@ -302,7 +302,7 @@ public class PathCompiler {
             // we're at the start of the stream, and don't know what type of parameter we have
             if (type == null) {
                 if (isWhitespace(c)) {
-                    continue;
+                    break;
                 }
 
                 if (c == OPEN_BRACE || isDigit(c) || DOUBLE_QUOTE == c || MINUS == c) {
@@ -321,29 +321,29 @@ public class PathCompiler {
                     else {
                         groupQuote++;
                     }
-                    break;
+                    continue;
                 case OPEN_PARENTHESIS:
                     groupParen++;
-                    break;
+                    continue;
                 case OPEN_BRACE:
                     groupBrace++;
-                    break;
+                    continue;
                 case OPEN_SQUARE_BRACKET:
                     groupBracket++;
-                    break;
+                    continue;
 
                 case CLOSE_BRACE:
                     if (0 == groupBrace) {
                         throw new InvalidPathException("Unexpected close brace '}' at character position: " + path.position());
                     }
                     groupBrace--;
-                    break;
+                    continue;
                 case CLOSE_SQUARE_BRACKET:
                     if (0 == groupBracket) {
                         throw new InvalidPathException("Unexpected close bracket ']' at character position: " + path.position());
                     }
                     groupBracket--;
-                    break;
+                    continue;
 
                 // In either the close paren case where we have zero paren groups left, capture the parameter, or where
                 // we've encountered a COMMA do the same
@@ -366,12 +366,12 @@ public class PathCompiler {
                                 case JSON:
                                     // parse the json and set the value
                                     param = new Parameter(parameter.toString());
-                                    break;
+                                    continue;
                                 case PATH:
                                     LinkedList<Predicate> predicates = new LinkedList<>();
                                     PathCompiler compiler = new PathCompiler(parameter.toString(), predicates);
                                     param = new Parameter(compiler.compile());
-                                    break;
+                                    continue;
                             }
                             if (null != param) {
                                 parameters.add(param);
@@ -380,7 +380,7 @@ public class PathCompiler {
                             type = null;
                         }
                     }
-                    break;
+                    continue;
             }
 
             if (type != null && !(c == COMMA && 0 == groupBrace && 0 == groupBracket && 1 == groupParen)) {
