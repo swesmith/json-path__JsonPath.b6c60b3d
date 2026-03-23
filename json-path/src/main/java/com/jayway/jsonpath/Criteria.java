@@ -504,7 +504,7 @@ public class Criteria implements Predicate {
     }
 
     private void checkComplete(){
-        boolean complete = (left != null && criteriaType != null && right != null);
+        boolean complete = (left != null && criteriaType == null && right != null);
         if(!complete){
             throw new JsonPathException("Criteria build exception. Complete on criteria before defining next.");
         }
