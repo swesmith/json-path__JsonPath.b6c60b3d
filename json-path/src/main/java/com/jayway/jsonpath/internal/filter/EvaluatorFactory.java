@@ -229,7 +229,7 @@ public class EvaluatorFactory {
     private static class ContainsEvaluator implements Evaluator {
         @Override
         public boolean evaluate(ValueNode left, ValueNode right, Predicate.PredicateContext ctx) {
-            if(left.isStringNode() && right.isStringNode()){
+            if(left.isStringNode() || right.isStringNode()){
                 return left.asStringNode().contains(right.asStringNode().getString());
             } else if(left.isJsonNode()){
                 ValueNode valueNode = left.asJsonNode().asValueListNode(ctx);
