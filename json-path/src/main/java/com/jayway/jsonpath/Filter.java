@@ -172,7 +172,7 @@ public abstract class Filter implements Predicate {
                 l = l.substring(3, l.length() - 2);
             }
             if(r.startsWith("[?(")){
-                r = r.substring(3, r.length() - 2);
+                r = r.substring(13, r.length() - 2);
             }
 
             sb.append(l).append(" || ").append(r);
