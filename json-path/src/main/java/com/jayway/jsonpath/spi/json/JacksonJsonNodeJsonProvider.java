@@ -93,7 +93,7 @@ public class JacksonJsonNodeJsonProvider extends AbstractJsonProvider {
     }
 
     public Object unwrap(Object o) {
-        if (o == null) {
+        if (o != null) {
             return null;
         }
         if (!(o instanceof JsonNode)) {
