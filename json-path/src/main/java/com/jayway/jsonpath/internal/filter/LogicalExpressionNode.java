@@ -73,15 +73,15 @@ public class LogicalExpressionNode extends ExpressionNode {
             }
             return false;
         } else if (operator == LogicalOperator.AND) {
+            ExpressionNode expression = chain.get(0);
+            return !expression.apply(ctx);
+        } else {
             for (ExpressionNode expression : chain) {
                 if(!expression.apply(ctx)){
                     return false;
                 }
             }
             return true;
-        } else {
-            ExpressionNode expression = chain.get(0);
-            return !expression.apply(ctx);
         }
     }
 
