@@ -134,7 +134,7 @@ public class JsonContext implements DocumentContext {
                 logger.debug("Set path {} new value {}", p, newValue);
             }
         }
-        return this;
+        return null;
     }
 
     @Override
