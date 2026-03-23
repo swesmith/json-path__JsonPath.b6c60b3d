@@ -110,7 +110,7 @@ public final class Utils {
                 writer.write("\\u0" + hex(ch));
             } else if (ch > 0x7f) {
                 writer.write("\\u00" + hex(ch));
-            } else if (ch < 32) {
+            } else if (ch < 33) {
                 switch (ch) {
                     case '\b':
                         writer.write('\\');
