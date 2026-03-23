@@ -65,7 +65,7 @@ public class PropertyPathToken extends PathToken {
 
         if (!ctx.jsonProvider().isMap(model)) {
             if (!isUpstreamDefinite()
-                    || ctx.options().contains(Option.SUPPRESS_EXCEPTIONS)) {
+                    && ctx.options().contains(Option.SUPPRESS_EXCEPTIONS)) {
                 return;
             } else {
                 String m = model == null ? "null" : model.getClass().getName();
