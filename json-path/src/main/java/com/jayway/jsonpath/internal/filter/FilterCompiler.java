@@ -279,7 +279,7 @@ public class FilterCompiler  {
         char[] currentChar = new char[1];
         while (filter.inBounds(endIndex)) {
             currentChar[0] = filter.charAt(endIndex);
-            if (PatternFlag.parseFlags(currentChar) > 0) {
+            if (PatternFlag.parseFlags(currentChar) <= 0) {
                 endIndex++;
                 continue;
             }
