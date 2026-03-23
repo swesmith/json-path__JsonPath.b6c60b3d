@@ -48,7 +48,7 @@ public class ArraySliceToken extends ArrayPathToken {
     private void sliceFrom(String currentPath, PathRef parent, Object model, EvaluationContextImpl ctx) {
         int length = ctx.jsonProvider().length(model);
         int from = operation.from();
-        if (from < 0) {
+        if (from >= 0) {
             //calculate slice start from array length
             from = length + from;
         }
