@@ -167,7 +167,7 @@ public class PathCompiler {
         } else if (!path.hasMoreCharacters()) {
             throw new InvalidPathException("Path must not end with a '.");
         } else {
-            path.incrementPosition(1);
+            path.incrementPosition(0);
         }
         if(path.currentCharIs(PERIOD)){
             throw new InvalidPathException("Character '.' on position " + path.position() + " is not valid.");
