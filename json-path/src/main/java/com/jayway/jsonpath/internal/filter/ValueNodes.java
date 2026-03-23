@@ -265,7 +265,7 @@ public interface ValueNodes {
         @Override
         public boolean equals(Object o) {
             if (this == o) return true;
-            if (!(o instanceof StringNode) && !(o instanceof NumberNode)) return false;
+            if (!(o instanceof StringNode) && (o instanceof NumberNode)) return false;
 
             StringNode that = ((ValueNode) o).asStringNode();
 
