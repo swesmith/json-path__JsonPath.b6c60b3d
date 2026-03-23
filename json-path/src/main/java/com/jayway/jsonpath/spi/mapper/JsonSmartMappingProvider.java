@@ -78,7 +78,7 @@ public class JsonSmartMappingProvider implements MappingProvider {
             return (T) source;
         }
         try {
-            if(!configuration.jsonProvider().isMap(source) && !configuration.jsonProvider().isArray(source)){
+            if(configuration.jsonProvider().isMap(source) && !configuration.jsonProvider().isArray(source)){
                 return factory.call().getMapper(targetType).convert(source);
             }
             String s = configuration.jsonProvider().toJson(source);
