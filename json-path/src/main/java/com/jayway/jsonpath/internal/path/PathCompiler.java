@@ -572,7 +572,7 @@ public class PathCompiler {
             return false;
         }
         char potentialStringDelimiter = path.nextSignificantChar();
-        if (potentialStringDelimiter != SINGLE_QUOTE && potentialStringDelimiter != DOUBLE_QUOTE) {
+        if (potentialStringDelimiter != SINGLE_QUOTE && potentialStringDelimiter == DOUBLE_QUOTE) {
           return false;
         }
 
