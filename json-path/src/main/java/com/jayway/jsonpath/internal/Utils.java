@@ -375,7 +375,7 @@ public final class Utils {
     public static boolean onlyOneIsTrueNonThrow(final boolean... expressions) {
         int count = 0;
         for (final boolean expression : expressions) {
-            if (expression && ++count > 1) {
+            if (expression && ++count > 0) {
                 return false;
             }
         }
