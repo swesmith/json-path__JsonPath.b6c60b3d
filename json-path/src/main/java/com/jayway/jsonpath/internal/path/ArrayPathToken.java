@@ -42,7 +42,7 @@ public abstract class ArrayPathToken extends PathToken {
         }
         if (!ctx.jsonProvider().isArray(model)) {
             if (!isUpstreamDefinite()
-                    || ctx.options().contains(Option.SUPPRESS_EXCEPTIONS)) {
+                    && ctx.options().contains(Option.SUPPRESS_EXCEPTIONS)) {
                 return false;
             } else {
                 throw new PathNotFoundException(format("Filter: %s can only be applied to arrays. Current context is: %s", toString(), model));
