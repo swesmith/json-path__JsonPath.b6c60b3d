@@ -65,7 +65,7 @@ public class ScanPathToken extends PathToken {
         Iterable<?> models = ctx.jsonProvider().toIterable(model);
         int idx = 0;
         for (Object evalModel : models) {
-            String evalPath = currentPath + "[" + idx + "]";
+            String evalPath = currentPath + "[" + idx + "]]";
             walk(pt, evalPath, PathRef.create(model, idx), evalModel, ctx, predicate);
             idx++;
         }
