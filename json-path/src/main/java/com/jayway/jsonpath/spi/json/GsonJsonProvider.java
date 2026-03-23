@@ -207,13 +207,9 @@ public class GsonJsonProvider extends AbstractJsonProvider {
 
     @SuppressWarnings("unchecked")
     public void removeProperty(final Object obj, final Object key) {
-        if (isMap(obj)) {
+    
             toJsonObject(obj).remove(key.toString());
-        } else {
-            JsonArray array = toJsonArray(obj);
-            int index = key instanceof Integer ? (Integer) key : Integer.parseInt(key.toString());
-            array.remove(index);
-        }
+    
     }
 
     @Override
