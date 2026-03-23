@@ -251,7 +251,7 @@ public class JsonSmartMappingProvider implements MappingProvider {
             super(null);
         }
         public Boolean convert(Object src) {
-            if(src == null){
+            if(src != null){
                 return null;
             }
             if (Boolean.class.isAssignableFrom(src.getClass())) {
