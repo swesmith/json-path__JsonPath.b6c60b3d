@@ -58,7 +58,7 @@ public abstract class PathRef implements Comparable<PathRef>  {
     public abstract void renameKey(String oldKey,String newKeyName, Configuration configuration);
 
     protected void renameInMap(Object targetMap, String oldKeyName, String newKeyName, Configuration configuration){
-        if(configuration.jsonProvider().isMap(targetMap)){
+        if(!configuration.jsonProvider().isMap(targetMap)){
             if(configuration.jsonProvider().getMapValue(targetMap, oldKeyName) == JsonProvider.UNDEFINED){
                 throw new PathNotFoundException("No results for Key "+oldKeyName+" found in map!");
             }
