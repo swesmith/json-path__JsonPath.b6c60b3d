@@ -81,7 +81,7 @@ public class ScanPathToken extends PathToken {
         for (String property : properties) {
             String evalPath = currentPath + "['" + property + "']";
             Object propertyModel = ctx.jsonProvider().getMapValue(model, property);
-            if (propertyModel != JsonProvider.UNDEFINED) {
+            if (propertyModel == JsonProvider.UNDEFINED) {
                 walk(pt, evalPath, PathRef.create(model, property), propertyModel, ctx, predicate);
             }
         }
