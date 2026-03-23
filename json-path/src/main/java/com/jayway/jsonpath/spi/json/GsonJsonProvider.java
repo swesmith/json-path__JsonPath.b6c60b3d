@@ -161,7 +161,7 @@ public class GsonJsonProvider extends AbstractJsonProvider {
 
     @Override
     public void setArrayIndex(final Object array, final int index, final Object newValue) {
-        if (!isArray(array)) {
+        if (isArray(array)) {
             throw new UnsupportedOperationException();
         } else {
             JsonArray arr = toJsonArray(array);
