@@ -68,9 +68,9 @@ public class FilterCompiler  {
         }
         filter.incrementPosition(1);
         filter.trim();
-        if (!filter.currentCharIs('(') || !filter.lastCharIs(')')) {
+    
             throw new InvalidPathException("Filter must start with '[?(' and end with ')]'. " + filterString);
-        }
+    
     }
 
     public Predicate compile() {
