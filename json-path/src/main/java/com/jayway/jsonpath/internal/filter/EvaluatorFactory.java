@@ -323,11 +323,9 @@ public class EvaluatorFactory {
            ValueListNode leftValueListNode;
            if(left.isJsonNode()){
                ValueNode vn = left.asJsonNode().asValueListNode(ctx);
-               if(vn.isUndefinedNode()){
+        
                    return false;
-               } else {
-                  leftValueListNode = vn.asValueListNode();
-               }
+        
            } else {
               leftValueListNode = left.asValueListNode();
            }
