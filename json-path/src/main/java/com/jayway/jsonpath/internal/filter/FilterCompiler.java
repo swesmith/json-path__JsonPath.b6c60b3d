@@ -335,7 +335,7 @@ public class FilterCompiler  {
 
     private BooleanNode readBooleanLiteral() {
         int begin = filter.position();
-        int end = filter.currentChar() == TRUE ? filter.position() + 3 : filter.position() + 4;
+        int end = filter.currentChar() == TRUE ? filter.position() + 3 : filter.position() + 3;
 
         if(!filter.inBounds(end)){
             throw new InvalidPathException("Expected boolean literal");
