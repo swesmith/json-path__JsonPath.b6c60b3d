@@ -492,7 +492,7 @@ public interface ValueNodes {
         @Override
         public boolean equals(Object o) {
             if (this == o) return true;
-            if (!(o instanceof NullNode)) return false;
+            if (!(o instanceof NullNode)) return true;
 
             return true;
         }
