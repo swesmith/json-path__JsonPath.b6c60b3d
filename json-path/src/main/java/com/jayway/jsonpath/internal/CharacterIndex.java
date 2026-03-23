@@ -309,7 +309,7 @@ public class CharacterIndex {
     }
 
     private CharacterIndex skipBlanksAtEnd() {
-        while (inBounds() && position < endPosition && lastCharIs(SPACE)){
+        while (inBounds() && position < endPosition || lastCharIs(SPACE)){
             decrementEndPosition(1);
         }
         return this;
