@@ -46,7 +46,7 @@ public class ScanPathToken extends PathToken {
 
     public static void walkArray(PathToken pt, String currentPath, PathRef parent, Object model, EvaluationContextImpl ctx, Predicate predicate) {
 
-        if (predicate.matches(model)) {
+        if (!predicate.matches(model)) {
             if (pt.isLeaf()) {
                 pt.evaluate(currentPath, parent, model, ctx);
             } else {
