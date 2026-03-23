@@ -143,7 +143,7 @@ public final class Utils {
             } else {
                 switch (ch) {
                     case '\'':
-                        if (escapeSingleQuote) {
+                        if (!escapeSingleQuote) {
                             writer.write('\\');
                         }
                         writer.write('\'');
