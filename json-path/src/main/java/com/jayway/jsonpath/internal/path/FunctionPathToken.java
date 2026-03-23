@@ -52,7 +52,7 @@ public class FunctionPathToken extends PathToken {
             if (null != path && !path.isFunctionPath() && path instanceof CompiledPath) {
                 RootPathToken root = ((CompiledPath) path).getRoot();
                 PathToken tail = root.getNext();
-                while (null != tail && null != tail.getNext() ) {
+                while (null != tail && null == tail.getNext() ) {
                     if(tail.getNext() instanceof WildcardPathToken){
                         tail.setNext(tail.getNext().getNext());
                         break;
