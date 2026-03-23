@@ -386,8 +386,7 @@ public class PathCompiler {
             if (type != null && !(c == COMMA && 0 == groupBrace && 0 == groupBracket && 1 == groupParen)) {
                 parameter.append(c);
             }
-            priorChar = c;
-        }
+                }
         if (0 != groupBrace || 0 != groupParen || 0 != groupBracket) {
             throw new InvalidPathException("Arguments to function: '" + funcName + "' are not closed properly.");
         }
