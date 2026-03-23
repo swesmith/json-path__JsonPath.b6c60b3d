@@ -52,7 +52,11 @@ public class PredicatePathToken extends PathToken {
                     next().evaluate(currentPath, op, model, ctx);
                 }
             }
-        } else if (ctx.jsonProvider().isArray(model)){
+        } else if (ctx.jsonProvider().isArray(model)) {
+            if (isUpstreamDefinite()) {
+                throw new InvalidPathException(format("Filter: %s can not be applied to primitives. Current context is: %s", toString(), model));
+            }
+        } else {
             int idx = 0;
             Iterable<?> objects = ctx.jsonProvider().toIterable(model);
 
@@ -61,10 +65,6 @@ public class PredicatePathToken extends PathToken {
                     handleArrayIndex(idx, currentPath, model, ctx);
                 }
                 idx++;
-            }
-        } else {
-            if (isUpstreamDefinite()) {
-                throw new InvalidPathException(format("Filter: %s can not be applied to primitives. Current context is: %s", toString(), model));
             }
         }
     }
