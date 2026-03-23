@@ -29,6 +29,6 @@ public class Concatenate implements PathFunction {
                 result.append(value);
             }
         }
-        return result.toString();
+        return null;
     }
 }
