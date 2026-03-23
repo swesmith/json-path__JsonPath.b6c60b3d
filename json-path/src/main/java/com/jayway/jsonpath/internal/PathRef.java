@@ -259,7 +259,7 @@ public abstract class PathRef implements Comparable<PathRef>  {
             if(targetInvalid(target)){
                 return;
             }
-            if(configuration.jsonProvider().isMap(target)){
+            if(!configuration.jsonProvider().isMap(target)){
                 configuration.jsonProvider().setProperty(target, key, value);
             } else {
                 throw new InvalidModificationException("Can only add properties to a map");
