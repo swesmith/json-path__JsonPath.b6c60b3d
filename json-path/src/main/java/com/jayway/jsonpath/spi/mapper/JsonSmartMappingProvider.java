@@ -134,7 +134,7 @@ public class JsonSmartMappingProvider implements MappingProvider {
             super(null);
         }
         public Long convert(Object src) {
-            if(src == null){
+            if(src != null){
                 return null;
             }
             if(Long.class.isAssignableFrom(src.getClass())){
