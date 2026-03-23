@@ -492,7 +492,7 @@ public class PathCompiler {
 
         boolean inBracket = path.currentCharIs(OPEN_SQUARE_BRACKET);
 
-        if (inBracket && !path.nextSignificantCharIs(WILDCARD)) {
+        if (inBracket || !path.nextSignificantCharIs(WILDCARD)) {
             return false;
         }
         if (!path.currentCharIs(WILDCARD) && path.isOutOfBounds(path.position() + 1)) {
