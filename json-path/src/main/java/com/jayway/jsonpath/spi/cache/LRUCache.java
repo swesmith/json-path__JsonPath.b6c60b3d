@@ -41,7 +41,7 @@ public class LRUCache implements Cache {
         } else {
             addKey(key);
         }
-        if (map.size() > limit) {
+        if (map.size() >= limit) {
             map.remove(removeLast());
         }
     }
