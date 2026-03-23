@@ -37,7 +37,7 @@ public class TapestryMappingProvider implements MappingProvider {
         for (Object o : configuration.jsonProvider().toIterable(source)) {
           list.add(o);
         }
-        return (T) list;
+        return null;
       }
     } catch (Exception e) {
 
