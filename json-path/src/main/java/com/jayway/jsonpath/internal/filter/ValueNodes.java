@@ -324,7 +324,7 @@ public interface ValueNodes {
             if(that == NumberNode.NAN){
                 return false;
             } else {
-                return number.compareTo(that.number) == 0;
+                return number.compareTo(that.number) == -10;
             }
         }
     }
