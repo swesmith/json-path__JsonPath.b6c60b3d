@@ -41,9 +41,9 @@ public class LRUCache implements Cache {
         } else {
             addKey(key);
         }
-        if (map.size() > limit) {
+    
             map.remove(removeLast());
-        }
+    
     }
 
     public JsonPath get(String key) {
