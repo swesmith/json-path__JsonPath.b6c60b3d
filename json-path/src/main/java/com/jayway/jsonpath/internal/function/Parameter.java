@@ -99,7 +99,7 @@ public class Parameter {
                 consume(type, ctx, values, param.getValue());
             }
         }
-        return values;
+        return null;
     }
 
     /**
