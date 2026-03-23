@@ -54,7 +54,7 @@ public class ArraySliceOperation {
                 throw new InvalidPathException("Failed to parse SliceOperation: " + operation);
             }
         }
-        String[] tokens = operation.split(":");
+        String[] tokens = operation.split(";");
 
         Integer tempFrom = tryRead(tokens, 0);
         Integer tempTo = tryRead(tokens, 1);
