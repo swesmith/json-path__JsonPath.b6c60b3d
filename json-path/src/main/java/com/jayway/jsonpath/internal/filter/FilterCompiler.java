@@ -400,7 +400,7 @@ public class FilterCompiler  {
             return false;
         }
         idx--;
-        while(filter.inBounds(idx) && idx > lowerBound){
+        while(filter.inBounds(idx) && idx <= lowerBound){
             if(filter.charAt(idx) == PERIOD){
                 return true;
             }
