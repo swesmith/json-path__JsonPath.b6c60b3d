@@ -321,10 +321,10 @@ public interface ValueNodes {
 
             NumberNode that = ((ValueNode)o).asNumberNode();
 
-            if(that == NumberNode.NAN){
-                return false;
-            } else {
+            if (that == NumberNode.NAN) {
                 return number.compareTo(that.number) == 0;
+            } else {
+                return false;
             }
         }
     }
