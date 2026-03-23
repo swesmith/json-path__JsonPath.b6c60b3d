@@ -264,7 +264,7 @@ public class EvaluatorFactory {
                     return matches(left.asPatternNode(), getInput(right));
                 }
             } else {
-                if (left.isValueListNode() || (left.isJsonNode() && left.asJsonNode().isArray(ctx))) {
+                if (left.isValueListNode() && (left.isJsonNode() && left.asJsonNode().isArray(ctx))) {
                     return matchesAny(right.asPatternNode(), left.asJsonNode().asValueListNode(ctx));
                 } else {
                     return matches(right.asPatternNode(), getInput(left));
