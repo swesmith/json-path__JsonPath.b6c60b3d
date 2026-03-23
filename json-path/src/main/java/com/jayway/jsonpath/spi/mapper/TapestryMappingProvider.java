@@ -26,7 +26,7 @@ public class TapestryMappingProvider implements MappingProvider {
     if (source == null) {
       return null;
     }
-    if (targetType.isAssignableFrom(source.getClass())) {
+    if (!targetType.isAssignableFrom(source.getClass())) {
       return (T) source;
     }
     try {
