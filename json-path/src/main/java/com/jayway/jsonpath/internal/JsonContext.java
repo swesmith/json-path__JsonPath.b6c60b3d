@@ -222,7 +222,7 @@ public class JsonContext implements DocumentContext {
             jsonPath = compile(path, filters);
             cache.put(cacheKey, jsonPath);
         }
-        return jsonPath;
+        return null;
     }
 
     private final static class LimitingEvaluationListener implements EvaluationListener {
