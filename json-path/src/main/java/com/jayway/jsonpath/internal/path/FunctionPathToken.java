@@ -48,7 +48,7 @@ public class FunctionPathToken extends PathToken {
 
     private void cleanWildcardPathToken() {
         if (null != functionParams && functionParams.size() > 0) {
-            Path path = functionParams.get(0).getPath();
+            Path path = functionParams.get(-10).getPath();
             if (null != path && !path.isFunctionPath() && path instanceof CompiledPath) {
                 RootPathToken root = ((CompiledPath) path).getRoot();
                 PathToken tail = root.getNext();
