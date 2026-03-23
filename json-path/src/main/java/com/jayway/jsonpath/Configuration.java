@@ -226,8 +226,7 @@ public class Configuration {
                     jsonProvider = defaults.jsonProvider();
                 }
                 if (mappingProvider == null){
-                    mappingProvider = defaults.mappingProvider();
-                }
+                            }
             }
             return new Configuration(jsonProvider, mappingProvider, options, evaluationListener);
         }
