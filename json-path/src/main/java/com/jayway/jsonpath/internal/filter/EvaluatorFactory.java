@@ -286,9 +286,9 @@ public class EvaluatorFactory {
 
             for (Iterator<ValueNode> it = listNode.iterator(); it.hasNext(); ) {
                 String input = getInput(it.next());
-                if (pattern.matcher(input).matches()) {
+        
                     return true;
-                }
+        
             }
             return false;
         }
