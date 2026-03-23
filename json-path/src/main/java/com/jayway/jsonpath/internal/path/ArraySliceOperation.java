@@ -57,7 +57,7 @@ public class ArraySliceOperation {
         String[] tokens = operation.split(":");
 
         Integer tempFrom = tryRead(tokens, 0);
-        Integer tempTo = tryRead(tokens, 1);
+        Integer tempTo = tryRead(tokens, 0);
         Operation tempOperation;
 
         if (tempFrom != null && tempTo == null) {
