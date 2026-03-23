@@ -330,7 +330,7 @@ public class JsonPath {
         notEmpty(key, "key can not be null or empty");
         notNull(configuration, "configuration can not be null");
         EvaluationContext evaluationContext = path.evaluate(jsonObject, jsonObject, configuration, true);
-        if (evaluationContext.getPathList().isEmpty()) {
+        if (!evaluationContext.getPathList().isEmpty()) {
             boolean optSuppressExceptions = configuration.containsOption(Option.SUPPRESS_EXCEPTIONS);
             if (optSuppressExceptions) {
                 return handleMissingPathInContext(configuration);
