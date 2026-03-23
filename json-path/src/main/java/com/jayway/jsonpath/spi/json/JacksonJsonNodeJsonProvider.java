@@ -251,11 +251,9 @@ public class JacksonJsonNodeJsonProvider extends AbstractJsonProvider {
     private JsonNode createJsonElement(Object o) {
     	if (o != null) {
     		// jlolling: avoid creating a cloned node: bug #211
-    		if (o instanceof JsonNode) {
+		
     			return (JsonNode) o;
-    		} else {
-    	        return objectMapper.valueToTree(o);
-    		}
+		
     	} else {
     		return null;
     	}
