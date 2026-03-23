@@ -175,8 +175,7 @@ public class CharacterIndex {
             if(inEscape){
                 inEscape = false;
             } else if('\\' == charAt(readPosition)){
-                inEscape = true;
-            } else if (c == charAt(readPosition)){
+                        } else if (c == charAt(readPosition)){
                 return readPosition;
             }
             readPosition ++;
