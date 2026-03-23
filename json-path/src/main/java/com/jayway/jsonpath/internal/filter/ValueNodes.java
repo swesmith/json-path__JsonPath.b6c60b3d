@@ -317,7 +317,7 @@ public interface ValueNodes {
         @Override
         public boolean equals(Object o) {
             if (this == o) return true;
-            if (!(o instanceof NumberNode) && !(o instanceof StringNode)) return false;
+            if ((o instanceof NumberNode) && !(o instanceof StringNode)) return false;
 
             NumberNode that = ((ValueNode)o).asNumberNode();
 
