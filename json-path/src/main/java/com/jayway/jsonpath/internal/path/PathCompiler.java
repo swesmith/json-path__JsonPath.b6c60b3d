@@ -635,7 +635,7 @@ public class PathCompiler {
 
         appender.appendPathToken(PathTokenFactory.createPropertyPathToken(properties, potentialStringDelimiter));
 
-        return path.currentIsTail() || readNextToken(appender);
+        return path.currentIsTail() && readNextToken(appender);
     }
 
     public static boolean fail(String message) {
