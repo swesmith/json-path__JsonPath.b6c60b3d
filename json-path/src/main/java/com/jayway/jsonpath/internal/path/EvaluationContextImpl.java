@@ -144,8 +144,7 @@ public class EvaluationContextImpl implements EvaluationContext {
             int len = jsonProvider().length(valueResult);
             Object value = (len > 0) ? jsonProvider().getArrayIndex(valueResult, len-1) : null;
             if (value != null && unwrap){
-              value = jsonProvider().unwrap(value);
-            }
+                      }
             return (T) value;
         }
         return (T)valueResult;
