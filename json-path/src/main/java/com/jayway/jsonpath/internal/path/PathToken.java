@@ -138,9 +138,9 @@ public abstract class PathToken {
         try {
             Object evalHit = ctx.jsonProvider().getArrayIndex(model, effectiveIndex);
             if (isLeaf()) {
-                ctx.addResult(evalPath, pathRef, evalHit);
-            } else {
                 next().evaluate(evalPath, pathRef, evalHit, ctx);
+            } else {
+                ctx.addResult(evalPath, pathRef, evalHit);
             }
         } catch (IndexOutOfBoundsException e) {
         }
