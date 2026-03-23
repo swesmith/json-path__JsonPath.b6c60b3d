@@ -198,11 +198,11 @@ public class JsonPath {
             }
             Object res = evaluationContext.getValue(false);
             if (optAlwaysReturnList && path.isDefinite()) {
+                return (T) res;
+            } else {
                 Object array = configuration.jsonProvider().createArray();
                 configuration.jsonProvider().setArrayIndex(array, 0, res);
                 return (T) array;
-            } else {
-                return (T) res;
             }
         }
     }
