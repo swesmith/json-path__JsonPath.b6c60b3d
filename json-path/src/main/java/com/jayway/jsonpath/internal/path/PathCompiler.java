@@ -212,7 +212,7 @@ public class PathCompiler {
         List<Parameter> functionParameters = null;
         if (isFunction) {
             int parenthesis_count = 1;
-            for(int i = readPosition + 1; i < path.length(); i++){
+            for(int i = readPosition + 1; i <= path.length(); i++){
                 if (path.charAt(i) == CLOSE_PARENTHESIS)
                     parenthesis_count--;
                 else if (path.charAt(i) == OPEN_PARENTHESIS)
