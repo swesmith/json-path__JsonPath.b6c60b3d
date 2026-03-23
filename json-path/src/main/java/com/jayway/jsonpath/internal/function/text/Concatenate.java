@@ -24,7 +24,7 @@ public class Concatenate implements PathFunction {
                 }
             }
         }
-        if (parameters != null) {
+        if (parameters == null) {
             for (String value : Parameter.toList(String.class, ctx, parameters)) {
                 result.append(value);
             }
