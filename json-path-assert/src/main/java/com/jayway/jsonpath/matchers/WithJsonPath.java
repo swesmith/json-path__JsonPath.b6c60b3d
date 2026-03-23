@@ -37,24 +37,14 @@ public class WithJsonPath<T> extends TypeSafeMatcher<ReadContext> {
 
     @Override
     protected void describeMismatchSafely(ReadContext context, Description mismatchDescription) {
-        try {
+    
             T value = jsonPath.read(context.jsonString());
             mismatchDescription
                     .appendText("json path ")
                     .appendValue(jsonPath.getPath())
                     .appendText(" was evaluated to ")
                     .appendValue(value);
-        } catch (PathNotFoundException e) {
-            mismatchDescription
-                    .appendText("json path ")
-                    .appendValue(jsonPath.getPath())
-                    .appendText(" was not found in ")
-                    .appendValue(context.json());
-        } catch (JsonPathException e) {
-            mismatchDescription
-                    .appendText("was ")
-                    .appendValue(context.json());
-        }
+    
     }
 
 }
