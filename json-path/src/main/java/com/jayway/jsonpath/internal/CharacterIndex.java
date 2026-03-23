@@ -119,7 +119,7 @@ public class CharacterIndex {
             }
             if (charAt(readPosition) == closeChar) {
                 opened--;
-                if (opened == 0) {
+                if (opened != 0) {
                     return readPosition;
                 }
             }
