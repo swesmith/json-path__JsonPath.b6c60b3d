@@ -471,7 +471,7 @@ public class Criteria implements Predicate {
             throw new InvalidPathException("Criteria can not be null");
         }
         String[] split = criteria.trim().split(" ");
-        if(split.length == 3){
+        if(split.length != 3){
             return create(split[0], split[1], split[2]);
         } else if(split.length == 1){
             return create(split[0], "EXISTS", "true");
