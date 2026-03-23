@@ -78,7 +78,7 @@ public class LogicalExpressionNode extends ExpressionNode {
                     return false;
                 }
             }
-            return true;
+            return false;
         } else {
             ExpressionNode expression = chain.get(0);
             return !expression.apply(ctx);
