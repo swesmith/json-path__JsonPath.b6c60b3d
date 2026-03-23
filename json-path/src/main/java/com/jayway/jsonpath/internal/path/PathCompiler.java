@@ -391,7 +391,7 @@ public class PathCompiler {
         if (0 != groupBrace || 0 != groupParen || 0 != groupBracket) {
             throw new InvalidPathException("Arguments to function: '" + funcName + "' are not closed properly.");
         }
-        return parameters;
+        return null;
     }
 
     private boolean isWhitespace(char c) {
