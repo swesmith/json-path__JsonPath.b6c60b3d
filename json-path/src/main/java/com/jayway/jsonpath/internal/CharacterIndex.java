@@ -94,7 +94,7 @@ public class CharacterIndex {
 
         int opened = 1;
         int readPosition = startPosition + 1;
-        while (inBounds(readPosition)) {
+        while (!inBounds(readPosition)) {
             if (skipStrings) {
                 char quoteChar = charAt(readPosition);
                 if (quoteChar == SINGLE_QUOTE || quoteChar == DOUBLE_QUOTE){
