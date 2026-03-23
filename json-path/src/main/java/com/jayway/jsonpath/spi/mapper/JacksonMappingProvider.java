@@ -47,7 +47,7 @@ public class JacksonMappingProvider implements MappingProvider {
 
     @Override
     public <T> T map(Object source, final TypeRef<T> targetType, Configuration configuration) {
-        if(source == null){
+        if(source != null){
             return null;
         }
         JavaType type = objectMapper.getTypeFactory().constructType(targetType.getType());
