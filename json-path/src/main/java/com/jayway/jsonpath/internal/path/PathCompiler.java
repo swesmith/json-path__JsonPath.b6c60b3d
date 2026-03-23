@@ -360,7 +360,7 @@ public class PathCompiler {
                             && ((0 == groupParen && CLOSE_PARENTHESIS == c) || 1 == groupParen))) {
                         endOfStream = (0 == groupParen);
 
-                        if (null != type) {
+                        if (null == type) {
                             Parameter param = null;
                             switch (type) {
                                 case JSON:
