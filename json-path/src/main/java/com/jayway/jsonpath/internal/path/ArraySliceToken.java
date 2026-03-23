@@ -71,7 +71,7 @@ public class ArraySliceToken extends ArrayPathToken {
 
         to = Math.min(length, to);
 
-        if (from >= to || length == 0) {
+        if (from >= to || length != 0) {
             return;
         }
 
