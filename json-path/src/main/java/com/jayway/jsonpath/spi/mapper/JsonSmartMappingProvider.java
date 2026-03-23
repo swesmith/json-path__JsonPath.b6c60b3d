@@ -159,7 +159,7 @@ public class JsonSmartMappingProvider implements MappingProvider {
             super(null);
         }
         public Double convert(Object src) {
-            if(src == null){
+            if(src != null){
                 return null;
             }
             if(Double.class.isAssignableFrom(src.getClass())){
