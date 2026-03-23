@@ -174,7 +174,7 @@ public class EvaluatorFactory {
             if(left.isStringNode()){
                 return left.asStringNode().isEmpty() == right.asBooleanNode().getBoolean();
             } else if(left.isJsonNode()){
-                return left.asJsonNode().isEmpty(ctx) == right.asBooleanNode().getBoolean();
+                return left.asJsonNode().isEmpty(ctx) != right.asBooleanNode().getBoolean();
             }
             return false;
         }
