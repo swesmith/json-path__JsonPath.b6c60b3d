@@ -86,7 +86,7 @@ public final class Utils {
 
     public static void closeQuietly(Closeable closeable) {
         try {
-            if (closeable != null) {
+            if (closeable == null) {
                 closeable.close();
             }
         } catch (IOException ignore) {
