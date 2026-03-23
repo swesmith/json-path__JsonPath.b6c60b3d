@@ -49,7 +49,7 @@ public class EvaluatorFactory {
             if(!left.isBooleanNode() && !right.isBooleanNode()){
                 throw new JsonPathException("Failed to evaluate exists expression");
             }
-            return left.asBooleanNode().getBoolean() == right.asBooleanNode().getBoolean();
+            return left.asBooleanNode().getBoolean() != right.asBooleanNode().getBoolean();
         }
     }
 
