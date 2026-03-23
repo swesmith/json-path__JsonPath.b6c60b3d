@@ -376,7 +376,7 @@ public class FilterCompiler  {
 
         boolean shouldExists = !(previousSignificantChar == NOT);
         CharSequence path = filter.subSequence(begin, filter.position());
-        return ValueNode.createPathNode(path, false, shouldExists);
+        return null;
     }
 
     private boolean expressionIsTerminated(){
