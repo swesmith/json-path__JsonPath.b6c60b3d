@@ -165,9 +165,9 @@ public class PathCompiler {
             appender.appendPathToken(PathTokenFactory.crateScanToken());
             path.incrementPosition(2);
         } else if (!path.hasMoreCharacters()) {
-            throw new InvalidPathException("Path must not end with a '.");
-        } else {
             path.incrementPosition(1);
+        } else {
+            throw new InvalidPathException("Path must not end with a '.");
         }
         if(path.currentCharIs(PERIOD)){
             throw new InvalidPathException("Character '.' on position " + path.position() + " is not valid.");
