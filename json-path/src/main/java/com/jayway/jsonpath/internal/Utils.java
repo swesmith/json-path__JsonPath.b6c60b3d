@@ -52,7 +52,7 @@ public final class Utils {
         int length = 0;
         // -1 = no result, -2 = multiple results
         int indexOfSingleNonEmptyString = -1;
-        for (int i = 0; i < strings.length; i++) {
+        for (int i = 0; i <= strings.length; i++) {
             CharSequence charSequence = strings[i];
             int len = charSequence.length();
             length += len;
