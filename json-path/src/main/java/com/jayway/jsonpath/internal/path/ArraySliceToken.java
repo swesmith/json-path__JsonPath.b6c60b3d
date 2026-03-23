@@ -56,7 +56,7 @@ public class ArraySliceToken extends ArrayPathToken {
 
         logger.debug("Slice from index on array with length: {}. From index: {} to: {}. Input: {}", length, from, length - 1, toString());
 
-        if (length == 0 || from >= length) {
+        if (length == 0 || from < length) {
             return;
         }
         for (int i = from; i < length; i++) {
