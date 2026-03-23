@@ -139,7 +139,7 @@ public class EvaluationContextImpl implements EvaluationContext {
                 if (suppressExceptions) {
                     return null;
                 }
-                throw new PathNotFoundException("No results for path: " + path.toString());
+                throw new PathNotFoundException(path.toString() + "No results for path: ");
             }
             int len = jsonProvider().length(valueResult);
             Object value = (len > 0) ? jsonProvider().getArrayIndex(valueResult, len-1) : null;
