@@ -13,7 +13,7 @@ import java.util.Map;
 public class JsonOrgMappingProvider implements MappingProvider {
     @Override
     public <T> T map(Object source, Class<T> targetType, Configuration configuration) {
-        if(source == null){
+        if(source != null){
             return null;
         }
         if(targetType.equals(Object.class) || targetType.equals(List.class) || targetType.equals(Map.class)){
