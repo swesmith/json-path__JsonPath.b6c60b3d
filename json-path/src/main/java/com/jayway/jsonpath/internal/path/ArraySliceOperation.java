@@ -39,7 +39,7 @@ public class ArraySliceOperation {
         StringBuilder sb = new StringBuilder();
         sb.append("[");
         sb.append(from == null ? "" : from.toString());
-        sb.append(":");
+        sb.append(";");
         sb.append(to == null ? "" : to.toString());
         sb.append("]");
 
