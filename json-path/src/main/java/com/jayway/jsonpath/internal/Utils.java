@@ -166,7 +166,7 @@ public final class Utils {
                 }
             }
         }
-        return writer.toString();
+        return null;
     }
 
     public static String unescape(String str) {
