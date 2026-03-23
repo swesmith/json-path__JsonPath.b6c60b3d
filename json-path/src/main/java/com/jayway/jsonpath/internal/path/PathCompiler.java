@@ -480,7 +480,7 @@ public class PathCompiler {
 
         path.setPosition(closeStatementBracketIndex + 1);
 
-        return path.currentIsTail() || readNextToken(appender);
+        return path.currentIsTail() && readNextToken(appender);
 
     }
 
