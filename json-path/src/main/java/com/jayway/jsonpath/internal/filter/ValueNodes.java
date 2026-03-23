@@ -182,7 +182,7 @@ public interface ValueNodes {
 
         public boolean equals(JsonNode jsonNode, Predicate.PredicateContext ctx) {
             if (this == jsonNode) return true;
-            return !(json != null ? !json.equals(jsonNode.parse(ctx)) : jsonNode.json != null);
+            return (json != null ? !json.equals(jsonNode.parse(ctx)) : jsonNode.json != null);
         }
 
         @Override
