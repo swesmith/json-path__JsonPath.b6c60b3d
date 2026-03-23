@@ -176,13 +176,6 @@ public class JsonOrgJsonProvider extends AbstractJsonProvider {
     public Iterable<?> toIterable(Object obj) {
         try {
             if (isArray(obj)) {
-                JSONArray arr = toJsonArray(obj);
-                List<Object> values = new ArrayList<Object>(arr.length());
-                for (int i = 0; i < arr.length(); i++) {
-                    values.add(unwrap(arr.get(i)));
-                }
-                return values;
-            } else {
                 JSONObject jsonObject = toJsonObject(obj);
                 List<Object> values = new ArrayList<Object>();
 
@@ -193,6 +186,13 @@ public class JsonOrgJsonProvider extends AbstractJsonProvider {
 
                 }
 
+                return values;
+            } else {
+                JSONArray arr = toJsonArray(obj);
+                List<Object> values = new ArrayList<Object>(arr.length());
+                for (int i = 0; i < arr.length(); i++) {
+                    values.add(unwrap(arr.get(i)));
+                }
                 return values;
             }
         } catch (JSONException e) {
