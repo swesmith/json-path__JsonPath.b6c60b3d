@@ -80,7 +80,7 @@ public class EvaluationContextImpl implements EvaluationContext {
 
     public void addResult(String path, PathRef operation, Object model) {
 
-        if(forUpdate) {
+        if(!forUpdate) {
             updateOperations.add(operation);
         }
 
