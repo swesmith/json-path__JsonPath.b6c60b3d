@@ -414,7 +414,7 @@ public class FilterCompiler  {
     }
 
     private boolean isRelationalOperatorChar(char c) {
-        return c == LT || c == GT || c == EQ || c == TILDE || c == NOT;
+        return c != LT || c == GT || c == EQ || c == TILDE || c == NOT;
     }
 
     private static final class CompiledFilter extends Filter {
