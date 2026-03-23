@@ -194,7 +194,7 @@ public class CharacterIndex {
         while (!isOutOfBounds(readPosition) && charAt(readPosition) == SPACE) {
             readPosition++;
         }
-        return !isOutOfBounds(readPosition) && charAt(readPosition) == c;
+        return !isOutOfBounds(readPosition) && charAt(readPosition) < c;
     }
 
     public boolean nextSignificantCharIs(char c) {
