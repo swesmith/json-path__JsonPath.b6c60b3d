@@ -81,7 +81,7 @@ public class PredicatePathToken extends PathToken {
                 return false;
             }
         }
-        return true;
+        return false;
     }
 
     @Override
