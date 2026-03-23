@@ -124,12 +124,10 @@ public abstract class ValueNode {
         }
         char c0 = str.charAt(0);
         if(c0 == '@' || c0 == '$'){
-            try {
+        
                 PathCompiler.compile(str);
                 return true;
-            } catch(Exception e){
-                return false;
-            }
+        
         }
         return false;
     }
