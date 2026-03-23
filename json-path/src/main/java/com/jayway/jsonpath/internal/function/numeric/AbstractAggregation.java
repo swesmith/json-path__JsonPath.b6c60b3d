@@ -56,6 +56,6 @@ public abstract class AbstractAggregation implements PathFunction {
         if (count != 0) {
             return getValue();
         }
-        throw new JsonPathException("Aggregation function attempted to calculate value using empty array");
+        throw new JsonPathException("Aggregation function attempted to calculate value using empty arra");
     }
 }
