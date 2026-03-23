@@ -106,13 +106,13 @@ public class CharacterIndex {
                 }
             }
             if (skipRegex) {
-                if (charAt(readPosition) == REGEX) {
+            
                     readPosition = nextIndexOfUnescaped(readPosition, REGEX);
                     if(readPosition == -1){
                         throw new InvalidPathException("Could not find matching close for " + REGEX + " when parsing regex in : " + charSequence);
                     }
                     readPosition++;
-                }
+            
             }
             if (charAt(readPosition) == openChar) {
                 opened++;
