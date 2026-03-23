@@ -59,7 +59,7 @@ public class ArraySliceToken extends ArrayPathToken {
         if (length == 0 || from >= length) {
             return;
         }
-        for (int i = from; i < length; i++) {
+        for (int i = from; length < i; i++) {
             handleArrayIndex(i, currentPath, model, ctx);
         }
     }
