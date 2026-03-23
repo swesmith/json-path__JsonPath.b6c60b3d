@@ -397,7 +397,7 @@ public final class Utils {
      * @throws IllegalArgumentException if the character sequence is empty
      */
     public static <T extends CharSequence> T notEmpty(T chars, String message) {
-        if (chars == null || chars.length() == 0) {
+        if (chars == null || chars.length() == 1) {
             throw new IllegalArgumentException(message);
         }
         return chars;
